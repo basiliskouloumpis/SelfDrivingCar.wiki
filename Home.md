@@ -1,7 +1,7 @@
 Welcome to the SelfDrivingCar wiki!
 
 
-<img width="1448" height="1086" alt="340416db-65ab-492f-a7e2-873d241d9c1e" src="https://github.com/user-attachments/assets/df4f3344-a517-4bdb-8ab0-d73d45cfcfd1" />
+<img width="800" height="600" alt="340416db-65ab-492f-a7e2-873d241d9c1e" src="https://github.com/user-attachments/assets/df4f3344-a517-4bdb-8ab0-d73d45cfcfd1" />
 
 
 <html>
